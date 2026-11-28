@@ -1,0 +1,62 @@
+/* DPT Technologies — navbar-specific styles */
+@import "../../theme.css";
+
+/* Portfolio button */
+.navbar-portfolio{
+  position:relative;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  flex:0 0 auto;
+  min-height:34px;
+  padding:8px 12px;
+  margin-left:4px;
+  border:1px solid rgba(11,94,234,.28);
+  border-radius:9px;
+  background:linear-gradient(135deg,rgba(255,255,255,.96),rgba(237,244,255,.96));
+  color:var(--blue);
+  text-decoration:none;
+  font-size:.72rem;
+  font-weight:800;
+  line-height:1;
+  white-space:nowrap;
+  box-shadow:0 5px 14px rgba(38,68,112,.10);
+  transition:transform .2s ease, box-shadow .2s ease, background .2s ease, color .2s ease;
+}
+
+.navbar-portfolio:hover{
+  transform:translateY(-1px);
+  color:#fff;
+  background:linear-gradient(135deg,var(--blue),var(--violet));
+  border-color:transparent;
+  box-shadow:0 9px 20px rgba(65,89,220,.22);
+}
+
+.navbar-portfolio svg{
+  flex:0 0 auto;
+}
+
+@media(max-width:1100px){
+  .navbar-links{
+    min-width:0;
+  }
+
+  .navbar-portfolio{
+    padding:8px 10px;
+    font-size:.7rem;
+    margin-left:2px;
+  }
+}
+
+@media(max-width:850px){
+  .mobile-portfolio{
+    color:var(--blue);
+    text-decoration:none;
+    justify-content:flex-start;
+  }
+
+  .mobile-portfolio svg{
+    margin-left:auto;
+  }
+}
